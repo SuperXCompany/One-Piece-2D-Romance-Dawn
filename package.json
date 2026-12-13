@@ -1,0 +1,27 @@
+{
+  "name": "one-piece-2d-romance-dawn",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.onepiece2d.romancedawn",
+    "productName": "One Piece 2D - Romance Dawn",
+    "files": [
+      "main.js",
+      "icon.ico",
+      "app/**/*"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "icon.ico"
+    }
+  },
+    "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}
+
